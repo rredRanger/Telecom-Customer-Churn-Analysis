@@ -1,0 +1,4 @@
+-- Data was imported using Oracle SQL Developer Import Wizard
+-- Source file: data/processed/churn_cleaned.csv
+-- Table: churn_data
+-- Total Rows Inserted: 7031
